@@ -31,7 +31,7 @@ function Home() {
     try {
 
       let apiResponse = await axios.get(
-        'ttps://hospitalmanagementbe-1.onrender.com/patients/'
+        'https://hospitalmanagementbe-1.onrender.com/patients/'
       )
 
       if (apiResponse.status === 200) {
@@ -48,7 +48,7 @@ function Home() {
   const onAddClick = async () => {
     try {
 
-      let apiResponse = await axios.post('ttps://hospitalmanagementbe-1.onrender.com/patients/',
+      let apiResponse = await axios.post('https://hospitalmanagementbe-1.onrender.com/patients/',
         {
           name,
           age,
@@ -82,7 +82,7 @@ function Home() {
 
   try {
 
-    let apiResponse = await axios.delete(`ttps://hospitalmanagementbe-1.onrender.com/patients//${id}`)
+    let apiResponse = await axios.delete(`https://hospitalmanagementbe-1.onrender.com/patients/${id}`)
     if (apiResponse.status === 200) {
       alert('Patient deleted successfully')
       getData()
